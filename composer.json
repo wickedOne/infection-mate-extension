@@ -30,7 +30,7 @@
     "infection/infection": ">=0.35.16",
     "mikey179/vfsstream": "^1.6.13",
     "phpmetrics/phpmetrics": "^2.12",
-    "phpstan/phpstan": "^2.4.0",
+    "phpstan/phpstan": "^2.4.1",
     "phpstan/phpstan-phpunit": "^2.1.11",
     "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0 || ^13.4.7"
   },
