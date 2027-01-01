@@ -2,6 +2,17 @@
 
 Infection extension for Symfony Mate (`wickedone/infection-mate-extension`, namespace `WickedOne\InfectionExtension`). It runs Infection once and lets the agent inspect the result (summary, escaped mutants, one mutant, mutator descriptions) without re-running.
 
+## Tools
+
+| User intent                                            | Tool                                                       |
+|--------------------------------------------------------|------------------------------------------------------------|
+| Run mutation testing, check the mutation score (MSI)   | `infection-run` (scope with `paths` or `options`)          |
+| What do the results look like, where are the test gaps | `infection-summary`                                        |
+| Which mutants escaped, which code is uncovered         | `infection-escaped` (`idsOnly` for just the ids)           |
+| Why did this mutant escape, how do I kill it           | `infection-escaped` with an `id` for one mutant            |
+| Check that the new tests kill specific mutants         | `infection-run` with the `id` option, a list of mutant ids |
+| How is Infection configured                            | `infection://config`                                       |
+
 ## Structure
 
 - `src/Capability/`: `RunTool` (`infection-run`), `SummaryTool` (`infection-summary`), `EscapedTool` (`infection-escaped`, lists a bucket or, with an `id`, inspects one mutant), `ConfigResource` (`infection://config`)
