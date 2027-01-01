@@ -72,7 +72,7 @@ vendor/bin/mate debug:capabilities
 vendor/bin/mate skills:validate
 ```
 
-Capabilities live in `src/Capability/` and are registered in `config/config.php`. See `CLAUDE.md` and `AGENTS.md` for conventions.
+Capabilities live in `src/Capability/` and are registered in `config/config.php`. See `AGENTS.md` for conventions.
 
 ## Resources
 
